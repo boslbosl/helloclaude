@@ -1,0 +1,1 @@
+"""BDA Studio Backend Application"""
